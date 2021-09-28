@@ -56,3 +56,20 @@ Congratulation, Your Github Pages website is ready now!
 # Further reading
 
 [How to create a custom theme](./How-to-create-a-custom-theme)
+
+# Q&A
+
+**Q: What should I do if I have already got a existed `username.github.io` repository?**
+
+A: You need do nothing special, just fill your Github information as usual.
+
+
+**Q: Does this plugin use something like `git push -f`, which will mess up my commit history?**
+
+A: No. No `git push -f` is used. 
+
+
+**Q: I'm in China and Publishing failed!**
+
+A: Retry several times, or use a network proxy to connect to Github.
+
