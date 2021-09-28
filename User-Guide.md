@@ -55,4 +55,4 @@ Congratulation, Your Github Pages website is ready now!
 
 # Further reading
 
-[How to create a custom theme](./How-to-create-custom-theme.md)
+[How to create a custom theme](./How-to-create-a-custom-theme.md)
