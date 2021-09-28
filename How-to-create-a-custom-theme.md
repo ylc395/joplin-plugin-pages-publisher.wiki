@@ -27,7 +27,7 @@ This tells Joplin Pages Publisher that there are 4 types of pages in our site.
 
 Create a directory named `templates`. Then create four template file there:
 
-about.ejs:
+index.ejs:
 
 ```ejs
 <html>
@@ -38,8 +38,8 @@ about.ejs:
   <body>
     <h1>Hello, Welcome to my site.</h1>
     <ul>
-      <li><a></a></li>
-      <li></li>
+      <li><a href="/archives">Archives</a></li>
+      <li><a href="/about">About</a></li>
     <ul>
   </body>
 </html>
