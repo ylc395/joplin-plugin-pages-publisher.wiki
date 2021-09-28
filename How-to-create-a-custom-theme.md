@@ -1,4 +1,4 @@
-_Before you start to create custom theme, I recommend strongly to read the tutorial in [RAEDME.md](../README.md#tutorial) to know what Joplin Pages Publisher can do._
+_Before you start to create custom theme, I recommend strongly to read the tutorial in [User Guide](./User-Guide) to know what Joplin Pages Publisher can do._
 
 # Learn By Doing
 
