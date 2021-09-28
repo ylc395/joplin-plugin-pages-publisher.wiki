@@ -34,7 +34,7 @@ In Articles panel, You can search some Joplin notes and add them to _Published_ 
 ## Step 5: Set up _Github_ inforamtion
 In Github panel, fill in your github information. For common users, User Name and Email will be enough.
 
-## Step 6: Generate and Publish
+## Step 6: Generate site and Publish
 Click _Generate_ button, all necessary files of your site will be generated. And then click _Publish_ button, they will be pushed into your github repository. 
 
 congratulation, Your Github Pages website is ready now!
