@@ -58,6 +58,9 @@ Congratulation, Your Github Pages website is ready now!
 [How to create a custom theme](./How-to-create-a-custom-theme)
 
 # Q&A
+**Q: Does this plugin support extended Markdown syntaxes in my notes?**
+
+A: Yes. This plugin will respect all extended Markdown syntaxes defined in Joplin Setting.
 
 **Q: What should I do if I have already got a existed `username.github.io` repository?**
 
