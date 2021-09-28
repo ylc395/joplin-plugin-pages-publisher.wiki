@@ -10,32 +10,45 @@ Then, [generate a Github token](https://docs.github.com/en/github/authenticating
 
 ![](./screenshots/token-setting.png)
 ## Step 1: Open this plugin's UI
-Open Joplin, Menu -> Tools -> Open Pages Publisher, to open this plugin's UI. Now you can see four tabs on top: 
+Joplin -> Menu -> Tools -> Open Pages Publisher, to open this plugin's UI.
+
+![](./screenshots/open-in-menu.png)
+
+ Now you can see four tabs on top: 
 
 1. Site
 2. Pages
 3. Articles
 4. Github
 
+![](./screenshots/four-tabs.png)
 ## Step 2: Set up _Site_
-In Site panel, you can define some global data and behaviour for you site.
+In Site panel, you can define some global data and behavior for you site.
 
 The _Theme_ is the most important configuration item. A _theme_ is a set of pages' templates and configuration. There is a built-in available theme named "Default". Creating you own theme is possible, but in this guide, we'll use the Default theme.
 
 Within the Default theme, `Site Name` field is required. Fill it and save Site configuration.
 
+![](./screenshots/site-panel.png)
+
 ## Step 3: Set up _Pages_
 In Pages panel, we see four pages in list. This means there will be four types of page in our site, defined by the Default theme.
 
-These four pages are all customizable, which means we can define some data or behaviour for that page. Please customize them one by one, as you like.
+![](./screenshots/pages-panel.png)
+
+These four pages are all customizable, which means we can define some data or behavior for that page. Please customize them one by one, as you like.
 
 ## Step 4: Add some _Articles_
-In Articles panel, You can search some Joplin notes and add them to _Published_ area. Notes in Published area will be transormed to HTML documents, using the template defined by theme.
+In Articles panel, You can search some Joplin notes and add them to _Published_ area. Notes in Published area will be transformed to HTML documents, using the template defined by theme.
+
+![](./screenshots/articles-panel.png)
 
 ## Step 5: Set up _Github_ inforamtion
 In Github panel, fill in your github information. For common users, User Name and Email will be enough.
 
+![](./screenshots/github-panel.png)
+
 ## Step 6: Generate site and Publish
 Click _Generate_ button, all necessary files of your site will be generated. And then click _Publish_ button, they will be pushed into your github repository. 
 
-congratulation, Your Github Pages website is ready now!
+Congratulation, Your Github Pages website is ready now!
