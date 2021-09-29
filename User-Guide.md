@@ -1,4 +1,4 @@
-Joplin Pages Publisher is really easy to use. Just follow these steps:
+Joplin Pages Publisher is really easy to use. Just follow these **6 steps(within 5 minutes)**:
 
 # Guide
 ## Step 0: Github ready
