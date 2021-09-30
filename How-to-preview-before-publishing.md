@@ -1,4 +1,4 @@
-If you know how to start a HTTP server in your machine, just do as usual. The root directory can be found in "Generated Successfully" modal.
+If you know how to start a HTTP server in your machine, just do as usual(Node.js / PHP / Apache or whatever). The root directory can be found in "Generated Successfully" modal.
 
 If you don't know how to start a HTTP server:
 
