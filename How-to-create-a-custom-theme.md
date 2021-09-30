@@ -71,7 +71,7 @@ Open Site panel, and select your theme to take effect.
 Click generate button to see final result.
 
 # Reference
-[Default theme](https://github.com/ylc395/joplin-plugin-page-publisher/blob/main/src/assets/default_theme) is a good reference. There are not differences between Default theme and your custom theme in mechanism
+[Default theme](https://github.com/ylc395/joplin-plugin-pages-publisher/tree/main/src/assets/default_theme) is a good reference. There are not differences between Default theme and your custom theme in mechanism
 
 # Appendix
 ## Env variables for a page
