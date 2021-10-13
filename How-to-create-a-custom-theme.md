@@ -61,7 +61,7 @@ Here are explanation of concepts:
 + Every Page defined in `config.js` should has a corresponding ejs template(with the same name)
 + Some **env variables**(listed in [appendix](#appendix)) will be injected for ejs templates rendering(for example, `$link`).
 + Any ejs syntaxes is available, such as `include`
-+ Assets(.js file / .css file / images etc.) should be placed in `_assets` directory under `my-beautiful-theme`
++ Assets(.js file / .css file / images etc.) of pages should be placed in `_assets` directory under `my-beautiful-theme`
 
 ## Step 3: Select your custom theme in UI, and generate
 Open Site panel, and select your theme to take effect. 
