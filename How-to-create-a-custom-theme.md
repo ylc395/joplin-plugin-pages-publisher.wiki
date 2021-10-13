@@ -108,7 +108,7 @@ interface PageEnv {
 
 interface Article {
   noteId: string;
-  // URL of this article page
+  // URL of this article page. No `/` in the start!
   fullUrl: string;
   // raw Markdown text
   content: string;
