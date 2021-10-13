@@ -26,7 +26,7 @@ This tells Joplin Pages Publisher that there are 4 types of pages in our site.
 Here are explanation of concepts:
 
 + There should be a field named `pages` in `config.json`. `pages` are a object, whose keys are all _Page Name_ (So in example above, `index` / `article` / `archives` / `about` are _Page Name_(s))
-+ Any string except for those starts with _, is acceptable as a page name
++ Any string except for those starts with `_` is acceptable as a page name
 + Each page name should hold a array value which represents customizable(in Page panel of Joplin Pages Publisher's UI) field of this page(in example above, they are all empty array, which means no customizable fields). Basically, if you are not going to share your theme to others, no customizable field is needed.
 
 
