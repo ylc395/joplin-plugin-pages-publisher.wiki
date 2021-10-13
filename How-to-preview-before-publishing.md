@@ -4,6 +4,6 @@ If you don't know how to start a HTTP server:
 
 1. Download & install [Node.js](https://nodejs.org/)
 2. Open Terminal (Linux / macOS users) / CMD (Window users)
-3. type in `npm i http-server -g`, and press Enter key
+3. type in `npm i -g http-server`, and press Enter key
 4. type in `http-server <output-dir>`(`<output-dir>`can be found in "Generated Successfully" modal)
 5. Open a browser, visit http://localhost:8080 to preview
