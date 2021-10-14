@@ -64,7 +64,7 @@ A: Yes. This plugin will respect all extended Markdown syntaxes enabled in Jopli
 
 **Q: What should I do if I have already got a existed `username.github.io` repository?**
 
-A: You need do nothing special, just fill your Github information as usual.
+A: You need do nothing special, just fill your Github information as usual. Attention: default target branch of Page Publisher is `main`, if your existed repository are using non-main branch(for example, `master`), you should set the right target branch in this plugin. 
 
 
 **Q: Does this plugin use something like `git push -f`, which will mess up my commit history?**
