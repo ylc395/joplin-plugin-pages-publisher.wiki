@@ -49,13 +49,9 @@ In Github panel, fill in your github information. For common users, User Name an
 ![](./screenshots/github-panel.png)
 
 ## Step 6: Generate site and Publish
-Click _Generate_ button, all necessary files of your site will be generated. And then click _Publish_ button, they will be pushed into your github repository. 
+Click _Generate_ button, all necessary files of your site will be generated. And then click _Publish_ button, they will be pushed into your Github repository. 
 
 Congratulation, Your Github Pages website is ready now!
-
-# Further reading
-
-[How to create a custom theme](./How-to-create-a-custom-theme)
 
 # Q&A
 **Q: Does this plugin support extended Markdown syntaxes in my notes?**
@@ -75,4 +71,9 @@ A: No. No `git push -f` is used.
 **Q: I'm in China and Publishing failed!**
 
 A: Retry several times, or use a network proxy to connect to Github.
+
+
+# Further reading
+
+[How to create a custom theme](./How-to-create-a-custom-theme)
 
