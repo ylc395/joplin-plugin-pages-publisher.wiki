@@ -6,7 +6,7 @@ Get a Github account, and [create a repository](https://github.com/new) named `u
 
 ![](https://pages.github.com/images/user-repo.png)
 
-Then, [generate a Github token](https://github.com/settings/tokens)(For common users, `public_repo` is enough), and copy it to Joplin Setting Panel of Pages Publisher.
+Then, [generate a Github token](https://github.com/settings/tokens)(For common users, scope `public_repo` is enough), and copy it to Joplin Setting Panel of Pages Publisher.
 
 ![](./screenshots/token-setting.png)
 
