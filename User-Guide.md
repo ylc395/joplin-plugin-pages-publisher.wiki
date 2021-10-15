@@ -6,7 +6,7 @@ Get a Github account, and [create a repository](https://github.com/new) named `u
 
 ![](https://pages.github.com/images/user-repo.png)
 
-Then, [generate a Github token](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token)(with `public_repo` scope), and copy it to Joplin Setting Panel of Pages Publisher.
+Then, [generate a Github token](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token)([which scope(s) should I provide to this token?](https://docs.github.com/en/developers/apps/building-oauth-apps/scopes-for-oauth-apps)), and copy it to Joplin Setting Panel of Pages Publisher.
 
 ![](./screenshots/token-setting.png)
 ## Step 1: Open this plugin's UI
