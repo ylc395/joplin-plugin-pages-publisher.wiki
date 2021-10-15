@@ -64,7 +64,7 @@ Congratulation, Your Github Pages website is ready now!
 
 A: Yes. This plugin will respect all extended Markdown syntaxes enabled in Joplin Setting.
 
-**Q: Does this plugin support transforming Joplin Markdown Link?
+**Q: Does this plugin support transforming Joplin Markdown Link?**
 
 A: Yes. But linked notes must be published articles, too.
 
