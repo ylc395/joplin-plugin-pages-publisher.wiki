@@ -12,7 +12,7 @@ Then, [generate a Github token](https://github.com/settings/tokens)(For common u
 
 Related Github docs about token(If you are concerned):
 
-+ https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token
++ [Github Official Guide of Github Token](https://docs.github.com/en/github/authenticating-to-github/keeping-your-account-and-data-secure/creating-a-personal-access-token])
 + [which scope(s) should I provide to this token?](https://docs.github.com/en/developers/apps/building-oauth-apps/scopes-for-oauth-apps)
 
 ## Step 1: Open this plugin's UI
