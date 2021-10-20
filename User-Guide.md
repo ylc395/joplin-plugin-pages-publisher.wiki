@@ -2,11 +2,7 @@ Joplin Pages Publisher is really easy to use. Just follow these **6 steps(within
 
 # Guide
 ## Step 0: Github ready
-Get a Github account, and [create a repository](https://github.com/new) named `username.github.io`, where `username` is your username on GitHub.
-
-![](https://pages.github.com/images/user-repo.png)
-
-Then, [generate a Github token](https://github.com/settings/tokens)(For common users, scope `public_repo` is enough), and copy it to Joplin Setting Panel of Pages Publisher.
+Get a Github account, and [generate a Github token](https://github.com/settings/tokens)(For common users, scope `public_repo` is enough), copy it to Joplin Setting Panel of Pages Publisher.
 
 ![](./screenshots/token-setting.png)
 
