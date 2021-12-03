@@ -120,6 +120,8 @@ interface Article {
   createdAt: number;
   updatedAt: number;
 
+  // front matter of this article
+  meta: Record<string, any>;
   tags: string[];
 }
 ```
